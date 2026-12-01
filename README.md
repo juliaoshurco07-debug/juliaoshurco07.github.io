@@ -104,7 +104,7 @@ Bun venit în portofoliul meu digital! Această pagină conține lucrările de l
 - **Link util:** [Deschide aplicația / Demo](https://snack.expo.dev/@julia7/proiect_final_osurco_iulia_it2401)
 - **Demonstrație Video (GIF):**  
 
-  ![Demo Eco4You](proiect_final.gif.gif)
+  ![Demo Eco4You](https://github.com/juliaoshurco07-debug/juliaoshurco07.github.io/blob/main/proiect_final.gif.gif)
 ---
 
 ## Tehnologii Utilizate
