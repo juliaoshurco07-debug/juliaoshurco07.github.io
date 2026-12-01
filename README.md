@@ -98,6 +98,15 @@ Bun venit în portofoliul meu digital! Această pagină conține lucrările de l
 
 ---
 
+## Proiect Final: Aplicația Mobilă pentru Sortarea Deșeurilor — Eco4You
+- **Descriere:** Dezvoltarea unei aplicații mobile inteligente în React Native dedicată recunoașterii automate a deșeurilor și promovării economiei circulare. Aplicația integrează scanarea și clasificarea deșeurilor asistată de Computer Vision (YOLOv8/CNN), un sistem interactiv de gamificare și recompense pentru utilizatori, precum și un panou de analiză pentru gestionarea reciclării.
+- **Fișiere și Cod:** [Vezi folderul proiectului final]()
+- **Link util:** [Deschide aplicația / Demo](https://snack.expo.dev/@julia7/proiect_final_osurco_iulia_it2401)
+- **Demonstrație Video (GIF):**  
+
+  ![Demo Eco4You](ECO4YOU.gif)
+---
+
 ## Tehnologii Utilizate
 - **Framework-uri & Limbaje:** React Native, Expo, JavaScript, Python
 - **Instrumente:** Git, GitHub Pages, VS Code
